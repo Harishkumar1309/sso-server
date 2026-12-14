@@ -1,0 +1,9 @@
+/keys/
+target/
+.idea/
+.vscode/
+*.iml
+
+# macOS & local tooling
+.DS_Store
+.github/modernize/
